@@ -1,8 +1,6 @@
-# AUREN-
-Privacy-first hybrid AI workspace: on-device Gemini Nano with Cloud Gemini fallback, built with React 19, Vite, TypeScript, Tailwind v4 and Firebase.
 <div align="center">
 
-# Auren Mark 
+# Auren Mark 12
 
 ### Private Hybrid AI Workspace
 
@@ -57,10 +55,10 @@ The result is a fast, private and customizable AI workspace with isolated per-us
 ## How It Works
 
 ```text
-            ┌───────────────┐
+            ┌──────────────┐
   Prompt ──▶│ Privacy Shield│── sensitive? ──▶ redact PII
-            └──────┬────────┘                        │
-                   ▼                                 ▼
+            └──────┬───────┘                        │
+                   ▼                                ▼
           ┌─────────────────┐   cannot handle   ┌──────────────────┐
           │ On-device Gemini│ ────────────────▶ │   Cloud Gemini   │
           │      Nano       │                   │ (flash-lite)     │
